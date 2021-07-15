@@ -1,0 +1,1 @@
+Hey man, I really liked your approach, the sudoku class made the strategy code very readable. I'm a beginner in programming and I'm also writing a sudoku solver and I'd like to play along with your solver, but I could not figure out how. Can you explain to me how to run the web-based gui? Cheers mate
